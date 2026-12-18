@@ -3,12 +3,12 @@ $ErrorActionPreference = 'Stop'
 $PackageName = 'aerion.install'
 $ToolsDir    = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
 
-$Url         = 'https://github.com/hkdb/aerion/releases/download/v0.3.6/Aerion-windows-setup-amd64.exe'
-$Checksum    = '89db6300cd15d0279255d729e04713c90f4f716869409a6b8c0b4d2359e231ba'
+$Url         = 'https://github.com/hkdb/aerion/releases/download/v0.3.7/Aerion-windows-setup-amd64.exe'
+$Checksum    = 'd27ffcb084edf7bc481dc77adb98c198109330de8211e40a06b80ebe574f83bc'
 
 if ($env:PROCESSOR_ARCHITECTURE -eq 'ARM64' -or $env:PROCESSOR_ARCHITEW6432 -eq 'ARM64') {
-    $Url         = 'https://github.com/hkdb/aerion/releases/download/v0.3.6/Aerion-windows-setup-arm64.exe'
-    $Checksum    = '0354d9d79859c0d6b03751ab58b377f4e1f8caa87a952b27167b970f67df1584'
+    $Url         = 'https://github.com/hkdb/aerion/releases/download/v0.3.7/Aerion-windows-setup-arm64.exe'
+    $Checksum    = '8267eba450e5e71c1be2f81237765a06e978e15720a7cad47035e58ee8025a61'
 }
 
 $PackageArgs = @{
