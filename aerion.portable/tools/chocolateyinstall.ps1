@@ -6,12 +6,12 @@ $ToolsDir     = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
 $ExeName      = 'aerion.exe'
 $FileFullPath = Join-Path $ToolsDir $ExeName
 
-$Url          = 'https://github.com/hkdb/aerion/releases/download/v0.3.7/Aerion-windows-amd64.exe'
-$Checksum     = '8b666475f53d9779c23d7eda61738167514999511a6aeacbdb147d54be1a45e9'
+$Url          = 'https://github.com/hkdb/aerion/releases/download/v0.3.8/Aerion-windows-amd64.exe'
+$Checksum     = '595297fa9b8c57a08d03b2b2e20ab66aa40a3428655effa119c107c580acfb5c'
 
 if ($env:PROCESSOR_ARCHITECTURE -eq 'ARM64' -or $env:PROCESSOR_ARCHITEW6432 -eq 'ARM64') {
-    $Url          = 'https://github.com/hkdb/aerion/releases/download/v0.3.7/Aerion-windows-arm64.exe'
-    $Checksum     = '894373c3d463e127fa7b0c37f2c8485ea4efc94154d47269337d3365fcbf8b57'
+    $Url          = 'https://github.com/hkdb/aerion/releases/download/v0.3.8/Aerion-windows-arm64.exe'
+    $Checksum     = '5a2ef4867151fd05b4e650385ce835de02952e5a7f884edb94829735b3d282d4'
 }
 
 $PackageArgs  = @{
